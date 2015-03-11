@@ -1,5 +1,5 @@
 ### Contributing to this Repository
-Microsoft Open Technologies requires all contributors (individuals and companies) to sign a Contribution License Agreement (CLA). If you already have a signed CLA with Microsoft Open Techhnologies you don't need to create a new one. Signing the CLA is a straight forward process:  
+Microsoft Open Technologies requires all contributors (individuals and companies) to sign a Contribution License Agreement (CLA). If you already have a signed CLA with Microsoft Open Technologies you don't need to create a new one. Signing the CLA is a straight forward process:  
 
 1. Fill out the form at Microsoft Open Technologies [CLA](https://cla.msopentech.com/) site
 2. Open the link sent to you from DocuSign
@@ -9,4 +9,8 @@ Microsoft Open Technologies requires all contributors (individuals and companies
 submit a new [CLA](https://cla.msopentech.com/)
 5. Once all required parties have signed, the CLA will be added to the CLA Library where the repository owners can
 verify you have a CLA.
-6. Fork the repository, generate Pull requests, comment on other pull requests and contribue to the Project!
+6. Fork the repository, generate Pull requests, comment on other pull requests and contribute to the Project!
+
+###NOTE:
+1. Pull requests from User accounts that do not have an associated [CLA](https://cla.msopentech.com/) will be ignored.
+2. _**Contributors MUST NOT include any code from a third party**_. Your pull requests should only contain your original code or original code changes to existing sources in the repository. If you are interested in adding new code source that has a dependency on some other open source project, please contact the core team before proceeding to ensure the license terms of the dependent code is compatible.
