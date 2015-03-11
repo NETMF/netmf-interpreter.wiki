@@ -5,7 +5,7 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
 [Microsoft Open Technologies.](http://msopentech.com/)
 ### Table of Contents
 1. Getting Started
-  1. Installing Pre-Requisites
+  1. [Installing Pre-Requisites](Installing Pre-Requisites)
   2. Forking the repository
   3. Build the SDK
   4. Build a platform firmware image
