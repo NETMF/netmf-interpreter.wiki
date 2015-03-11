@@ -1,4 +1,4 @@
-### Coding Standards For .NET Micro Framework
+### Coding Standards for .NET Micro Framework
 Coding standards take two general forms:
 * coding guidelines
 * style guidelines
