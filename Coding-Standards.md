@@ -24,7 +24,7 @@ Coding guidelines are focused on correctness and robustness of the source code, 
 1. Don't re-write existing code for the sake of meeting a guideline  
 Re-writing existing, working and technically correct code that doesn't happen to conform to the guidelines is generally a waste of time. One exception to this is an area of code that, based on future roadmap and design plans is expected to undergo a number of significant changes. In such a case it is often a good idea to make a single initial change that brings the source into full conformance in one shot, rather than piecemeal across multiple functional code changes.
 2. Say it in code  
-Use aspects of the language to express intent and usage, don't rely on a comment or naming convention. (e.g. if a C/C++ function take a pointer as a parameter that it only reads from then use the 'const' keyword to express that intent and allow the compiler to enforce it) There are a number of coding rules that fall under this general rule, keeping this in mind as an overarching philosophy will help in understanding what the correct thing to do is and why.
+Use aspects of the language to express intent and usage, don't rely on a comment or naming convention. (e.g. if a C/C++ function takes a pointer as a parameter that it only reads from - then use the 'const' keyword to express that intent and allow the compiler to enforce it) There are a number of coding rules that fall under this general rule, keeping this in mind as an overarching philosophy will help in understanding what the correct thing to do is and why.
 
 #### Common General coding styles for "C" derived languages
 ##### Naming conventions
