@@ -7,15 +7,7 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
 1. [Getting Started](Getting Started)
 2. [Differences from previous CodePlex and the Porting Kit releases](Differences From CodePlex)
 3. [Contributing](Contributing)
-4. Coding Standards
-  1. Difference between coding guidelines and style guidelines
-  2. Common General coding styles for "C" derived languages
-  2. Managed code guidelines
-    1. FxCop Rules
-    2. StyleCop Rules
-  3. Native code guidelines
-    1. C/C++ Coding guidelines
-    2. C/++ Style guidelines
+4. [Coding Standards](Coding Standards)
 
 
 
