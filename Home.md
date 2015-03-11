@@ -6,11 +6,7 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
 ### Table of Contents
 1. [Getting Started](Getting Started)
 2. [Differences from previous CodePlex and the Porting Kit releases](Differences From CodePlex)
-3. Contributing
-  1. [Contribution License Agreement (CLA)](Contribution License Agreement)
-  2. Create a pull request
-  3. Respond to review comments
-  4. Core Team member commits changes to origin repository
+3. [Contributing](Contributing)
 4. Coding Standards
   1. Difference between coding guidelines and style guidelines
   2. Common General coding styles for "C" derived languages
