@@ -1,5 +1,5 @@
 ## Contributing to the .NET Micro Framework
-While the .NET Micro Framework is sponsored by Microsoft Open Technologies it is an Open Source project and therefore we encourage and welcome contributions from the development community. As with any Open Source project there are a few rules to follow, in order to avoid complete chaos and mass fragmentation.
+While the .NET Micro Framework is sponsored by Microsoft Open Technologies it is an Open Source project and therefore we encourage and welcome contributions from the development community. As with any Open Source project - in order to avoid complete chaos and mass fragmentation, there are a few rules to follow, .
 
 ### Pre-requisites for Contributing
 1. Sign a [Contribution License Agreement (CLA)](Contribution License Agreement) (One time activity)
