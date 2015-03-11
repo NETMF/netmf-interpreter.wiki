@@ -10,7 +10,7 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
   3. Build the SDK
   4. Build a platform firmware image
 2. Contributing
-  1. [Contributor License Agreement (CLA)](Contribution License Agreement)
+  1. [Contribution License Agreement (CLA)](Contribution License Agreement)
   2. Create a pull request
   3. Respond to review comments
   4. Core Team member commits changes to origin respository
