@@ -4,11 +4,7 @@
 using Visual Studio for resource constrained embedded devices. .NET Micro Framework is open sourced by
 [Microsoft Open Technologies.](http://msopentech.com/)
 ### Table of Contents
-1. Getting Started
-  1. [Installing Pre-Requisites](Installing Pre-Requisites)
-  2. Forking the repository
-  3. Build the SDK
-  4. Build a platform firmware image
+1. [Getting Started](Getting Started)
 2. Contributing
   1. [Contribution License Agreement (CLA)](Contribution License Agreement)
   2. Create a pull request
