@@ -12,5 +12,5 @@ verify you have a CLA.
 6. Fork the repository, generate Pull requests, comment on other pull requests and contribute to the Project!
 
 ###NOTE:
-1. Pull requests from User accounts that do not have an associated [CLA](https://cla.msopentech.com/) will be ignored.
+1. Pull requests from User accounts that do not have an associated [CLA](https://cla.msopentech.com/) **will be ignored.**
 2. _**Contributors MUST NOT include any code from a third party**_. Your pull requests should only contain your original code or original code changes to existing sources in the repository. If you are interested in adding new code source that has a dependency on some other open source project, please contact the core team before proceeding to ensure the license terms of the dependent code is compatible.
