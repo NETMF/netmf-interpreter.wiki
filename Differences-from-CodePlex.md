@@ -11,3 +11,5 @@ In the past the SDK MSI included multiple framework versions, this increased the
 4. Building the SDK is much simpler  
 While we don't expect device vendors to build the SDK unless working with pre-release code we've made building the SDK a simple command `build_sdk.cmd`. When we run official automated builds there are a few parameters applied, but for non-production builds no arguments are needed. 
 
+5. Legacy kernel mode USB drivers are no longer provided  
+Support for the legacy driver is officially deprecated as of v4.4. While the debugger and MFDeploy will still see and support devices with the legacy driver, future major versions of the .NET Micro Framework and tools will not. See the sample in the MCBSTM32F400 solution for a USB configuration that does not require a driver or custom INF. (e.g. no WHQL signatures and driver installers needed! :smiley: ) or the [USB driver configuration](USB Driver Configuration) Wiki article
