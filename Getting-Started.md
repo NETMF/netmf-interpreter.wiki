@@ -21,7 +21,10 @@ If you want to generate a VSIX package for Visual Studio 2015 Preview, you must 
 #### Building the SDK
 1. Open a command prompt and navigate to the root of the repository
 2. Run the build_sdk.cmd command script to generate a new SDK MSI and VSIX packages.  
-This will generate the SDK installer MSI and the VSIX packages in the BuildOutput folder
+This will generate the SDK installer MSI and the VSIX packages in the BuildOutput folder:  
+`...\netmf-interpreter\BuildOutput\public\Release\Server\msm\MicroFrameworkSDK.MSI`  
+`...\netmf-interpreter\BuildOutput\public\Release\Server\dll\netmfvs2012.vsix`  
+`...\netmf-interpreter\BuildOutput\public\Release\Server\dll\netmfvs2013.vsix`  
 
 #### Building a firmware solution
 1. Open a command prompt and navigate to the root of the repository
