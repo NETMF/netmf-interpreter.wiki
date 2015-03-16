@@ -1,0 +1,2 @@
+The branching strategy for the .NET Micro Framework is a common form using a master branch for all official releases, hotfix branches for any patches and a dev branch for centralizing future development and individual feature branches for in progress feature work. A more detailed description of the process is available in this excellent [article](http://nvie.com/posts/a-successful-git-branching-model/) by @nvie.
+
