@@ -20,8 +20,8 @@ Forking the repository is a simple click on the "Fork" button on the repositorie
 3. Ensure that the your changes can be merged into "upstream" NETMF repository without any conflicts  
 `git checkout dev`  
 `git pull upstream dev`  
-`get checkout <topic name>`  
-`get rebase dev`  
+`git checkout <topic name>`  
+`git rebase dev`  
 4. Push your local topic branch to your GitHub repository  
 `git push origin <topic name>`
 5. Create a Pull Request from the topic branch of your GitHub repository to dev branch of "upstream" NETMF repository  
