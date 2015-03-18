@@ -37,7 +37,7 @@ This will generate the SDK installer MSI and the VSIX packages in the BuildOutpu
 1. Open a command prompt and navigate to the root of the repository
 2. run setenv_<toolset> <args> to set up the build environment for the tool-set you have.  
 Example: `C:\GitHub\Netmf\netmf-interpreter>setenv_mdk 5.05`  
-**NOTE:** For the ARMCC tool chain the version number provided to setenv_mdk.cmd is the **compiler version number** and **NOT** the KEIL MDK/uVision version number. (e.g. FOr KEil MDK v5.13 the ARMCC version is 5.05) This is to keep the settings consistent between the KEIL and ARM DS-x tool suites, which share the same compiler.
+**NOTE:** For the ARMCC tool chain the version number provided to setenv_mdk.cmd is the **compiler version number** and **NOT** the KEIL MDK/uVision version number. (e.g. for KEIL MDK v5.13 the ARMCC version is 5.05) This is to keep the settings consistent between the KEIL and ARM DS-x tool suites, which share the same compiler.
 3. navigate to the `Solutions\<platformname>` folder for the platform you wish to build
 4. Select the build flavor of the tools  
 `set FLAVOR_WIN=`(Release | Debug)
