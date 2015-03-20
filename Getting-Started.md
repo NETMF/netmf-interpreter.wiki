@@ -23,7 +23,7 @@ For example:
 ```  
 
 ### Building the Code
-**NOTE:** There are a number of online tutorials for how to build the NETMF code that list additional steps that are not applicable to the v4.4 and later. You should treat these as highly advanced optimization hints and reviewed with a skeptical eye as the issues the original authors faced and wrote the article to deal with, may not exist anymore. (Some are not needed, while others were unnecessary. In some cases the instructions were just wrong or potentially problematic due to a confusion on the differences between the Porting Kit and raw source tree builds that previously existed. Hopefully with the move to GitHub, a regularly updated WIKI and the simpler build support in V4.4 we can eliminate the confusion. )
+**NOTE:** There are a number of online tutorials for how to build the NETMF code that list additional steps that are not applicable to the v4.4 and later. You should treat these as highly advanced optimization hints and reviewed with a skeptical eye as the issues the original authors faced and wrote the article to deal with, may not exist anymore. Some contained steps that were simply unnecessary. However, in some cases the instructions are just wrong or potentially problematic due to a confusion on the differences between the Porting Kit and raw source tree builds that previously existed. Hopefully with the move to GitHub, a regularly updated WIKI and the simpler build support in V4.4 we can eliminate the confusion.
 
 #### Building the SDK
 1. Open a command prompt and navigate to the root of the repository
@@ -35,20 +35,15 @@ This will generate the SDK installer MSI and the VSIX packages in the BuildOutpu
 
 #### Building a firmware solution
 1. Open a command prompt and navigate to the root of the repository
-2. run setenv_<toolset> <args> to set up the build environment for the tool-set you have.  
+2. Run `setenv_<toolset> <args>` to set up the build environment for the tool-set you have.  
 Example: `C:\GitHub\Netmf\netmf-interpreter>setenv_mdk 5.05`  
-**NOTE:** For the ARMCC tool chain the version number provided to setenv_mdk.cmd is the **compiler version number** and **NOT** the KEIL MDK/uVision version number. (e.g. for KEIL MDK v5.13 the ARMCC version is 5.05) This is to keep the settings consistent between the KEIL and ARM DS-x tool suites, which share the same compiler.
-3. navigate to the `Solutions\<platformname>` folder for the platform you wish to build
-4. Select the build flavor of the tools  
-`set FLAVOR_WIN=`(Release | Debug)
-This step is new for anyone coming from previous versions. This is a temporary step as part of transitioning the build.
-If you forget this you may get build errors about missing binaries. We intend to resolve this with further improvements
-to the build.
-5. Run msbuild to build the firmware  
-While a simple `msbuild` with no arguments is enough it tends to make for a noisy display. An easier to follow and faster build
-is achieved by providing the options for generating a detailed log file but use only minimal logging to the console window as
-follows:  
-`msbuild /flp:verbosity=detailed /clp:verbosity=minimal`
+**NOTE:** For the ARMCC tool chain the version number provided to setenv_mdk.cmd is the **compiler version number** and **NOT** the KEIL MDK/uVision version number. (e.g. for KEIL MDK v5.14 the ARMCC version is 5.05) This is to keep the settings consistent between the KEIL and ARM DS-x tool suites, which share the same compiler.
+3. Navigate to the `Solutions\<platformname>` folder for the platform you wish to build
+4. Run msbuild to build the firmware  
+While a simple `msbuild` with no arguments is enough it tends to make for a noisy display. An easier to follow and faster build is achieved by providing the options for generating a detailed log file but use only minimal logging to the console window as follows:  
+`msbuild /flp:verbosity=detailed /clp:verbosity=minimal`  
+This will build the Release version of the firmware for FLASH. If you want to build the debug version simply add 
+`/p:FLAVOR=Debug` to the command line to set the FLAVOR property to Debug.
 
 A commonly used shortcut for the build command is to use a command line alias via DOSKEY as follows:  
 `DOSKEY mfbld=cls$Tmsbuild /flp:verbosity=detailed /clp:verbosity=minimal $*`
