@@ -3,14 +3,14 @@
 1. Fork the repository from GitHub  
 This will create public copy of the repository in your GitHub account on the GitHub servers. All pull requests must come from a public GitHub repository. Forking the repository is a simple click on the "Fork" button on the repositories page in GitHub.
 2. Clone your forked repository to your local system
-When deciding on the location on your local system it is recommended to use a path that will leave at least one level of directory hierarchy from the root to accommodate the additional binaries from step #3 (See the example following these steps for more details, the cloned folder is named `netmf-interpreter` in the example. ) The git command for cloning is:  
+When deciding on the location on your local system it is recommended to use a path that will leave at least one level of directory hierarchy from the root to accommodate the additional binaries from step #5 (See the example following these steps for more details, the cloned folder is named `netmf-interpreter` in the example. ) The git command for cloning is:  
 `git clone https://github.com/<your GitHub ID>/netmf-interpreter.git`  
 3. In your local repository, configure a remote to "upstream" NETMF repository  
 Establishing the official repository as the "Upstream" repository for your local clone enables you to pull changes from the latest official commits into your repository and resolve merge issues locally before submitting a pull request. The command for establishing the Upstream remote is:  
 `git remote add upstream https://github.com/NETMF/netmf-interpreter.git`
 4. Download the [binary tools](http://netmf.github.io/downloads/build-tools.zip) zip file  
 The zip contains binaries necessary to build the SDK along with support files needed to build custom device images. Our longer term goal is to remove the need for these binaries - so they are a separate download at present.
-4. Unzip the contents of the tools zip to the parent folder of the repository  
+5. Unzip the contents of the tools zip to the parent folder of the repository  
 The tools and bin folders in the zip should become siblings of the folder containing the repository.
 For example:  
 ```  
