@@ -4,3 +4,5 @@
     * [Contribution License Agreement](Contribution License Agreement)
   * [Coding Standards](Coding Standards)
   * [Branching Strategy](Branching Strategy)
+* [Architecture](Architecture)
+
