@@ -37,17 +37,17 @@ contextual element to the identifier. So that if an identifier is lowercase in c
 This helps to clarify what belongs to what in complex code, especially when viewing a difference in a side by side fashion. Furthermore, line wrapping of parameter and initializer lists should prefer wrapping before the separating punctuation (usually a comma) and align the punctuation with the opening. Example:  
 ````
 // BAD
-void Foo(int one,
-         int two,
-         int three );
- 
-// BAD
 void Foo( int one, int two,
           int three );
 // GOOD
 void Foo( int one, int two, int three );
 
-// GOOD
+// Better
+void Foo(int one,
+         int two,
+         int three );
+ 
+// BEST
 void Foo( int one
         , int two
         , int three
