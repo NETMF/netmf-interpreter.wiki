@@ -18,6 +18,7 @@ The physical hardware is, generally speaking up to the system designer. The .NET
 - ADI BlackFin
 - SuperH 2
 - ARMv6
+
 The .NET Micro Framework does not require or use any virtual memory or Memory Management Unit (MMU), though if you have one in your hardware there are sometimes advantages to enabling it. (i.e. Many of the ARM7 and ARM9 micro architecture based SoCs required enabling the MMU to get the performance benefits of caching)
 
 ##### CPU Support
