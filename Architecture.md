@@ -14,7 +14,7 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * Base Class Libraries
 
 ##### Physical Hardware
-The physical hardware is, generally speaking up to the system designer. The .NET Micro Framework is portable to any 32 bit micro controller with a reasonably modern C++ compiler. Based on popular demand the framework is currently built and tested for ARM Cortex-Mx micro-controllers. However, other processors are plausible. In fact the emulator that ships with the SDK is actually a port of the framework on top of Microsoft(R) Windows. Furthermore, third parties can, and have, built support for other processor architectures including big-endian as well as little-endian architectures:
+The physical hardware is, generally speaking, up to the system designer. The .NET Micro Framework is portable to any 32 bit micro controller with a reasonably modern C++ compiler. Based on popular demand the framework is currently built and tested for ARM Cortex-Mx micro-controllers. However, other processors are plausible. In fact the emulator that ships with the SDK is actually a port of the framework on top of Microsoft(R) Windows. Furthermore, third parties can, and have, built support for other processor architectures including big-endian as well as little-endian architectures:
 - ADI BlackFin
 - SuperH 2
 - ARMv6
