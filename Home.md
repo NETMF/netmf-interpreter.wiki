@@ -5,9 +5,12 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
 [Microsoft Open Technologies.](http://msopentech.com/)
 ### Table of Contents
 1. [Getting Started](Getting Started)
-2. [Differences from previous CodePlex and the Porting Kit releases](Differences From CodePlex)
-3. [Contributing](Contributing)
-4. [Coding Standards](Coding Standards)
+  1. [Differences from previous CodePlex and the Porting Kit releases](Differences From CodePlex)
+  2. [Contributing](Contributing)
+  3. [Coding Standards](Coding Standards)
+  4. [Branching Strategy](Branching Strategy)
+2. [Architecture of the .NET Micro Framework](Architecture)
+3. Navigating the code
 
 
 
