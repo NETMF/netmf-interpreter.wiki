@@ -6,15 +6,12 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 #### Layers
 * [Physical hardware](Hardware Layer) (not shown in diagram)
 * [CPU Support layer (CPU)](CPU Layer)
-* Hardware Abstraction Layer (HAL)
+* [Hardware Abstraction Layer (HAL)](HAL Layer)
 * Operating System (OS)
 * Platform Abstraction Layer (PAL)
 * Common Language Runtime (CLR)
 * Interop
 * Base Class Libraries
-
-##### Hardware Abstraction Layer
-This layer, as the name implies is responsible for abstracting out the hardware from the rest of the system. In effect it serves the role of an OS in providing Device Drivers for the rest of the system. If you have a full OS with its own driver model then a FULL HAL is usually not necessary. (The Windows port for the emulator uses a minimal HAL with most of the abstraction coming from the underlying OS)
 
 ##### Operating System
 Generally speaking the .NET Micro Framework does not require an OS. However, as of v4.4 the updated port of the lwIP network stack requires a minimal pre-emptive thread scheduler and basic synchronization primitives. While the support is portable to just about any micro controller scale threading kernel the currently tested implementation is the CMSIS-RTX implementation from ARM.
