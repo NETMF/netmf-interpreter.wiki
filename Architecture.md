@@ -10,11 +10,8 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * [Operating System (OS)](OS Layer)
 * [Platform Abstraction Layer (PAL)](PAL Layer)
 * [Common Language Runtime (CLR)](CLR Layer)
-* Interop
+* [Interop](Interop Layer)
 * Base Class Libraries
-
-##### Interop
-The interop layer is an extensible set of native code libraries that enable managed code libraries to expose functionality that is ultimately implemented in the native code of the system (much like P/Invoke does on the Mobile and desktop variants of the .NET Runtime).
 
 ##### Base Class Libraries (BCL)
 These are the standard .NET Assemblies that are part of the framework. These provide the base types like strings and collections along with more advanced support such as networking etc...
