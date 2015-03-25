@@ -13,9 +13,6 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * Interop
 * Base Class Libraries
 
-##### Operating System
-Generally speaking the .NET Micro Framework does not require an OS. However, as of v4.4 the updated port of the lwIP network stack requires a minimal pre-emptive thread scheduler and basic synchronization primitives. While the support is portable to just about any micro controller scale threading kernel the currently tested implementation is the CMSIS-RTX implementation from ARM.
-
 ##### Platform Abstraction Layer (PAL)
 The PAL is responsible for abstracting the differences between using a full OS or a FULL HAL or various combinations of the options for abstracting the hardware. It provides a consistent lower level API surface for the rest of the runtime to work on. 
 
