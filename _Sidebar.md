@@ -5,4 +5,14 @@
   * [Coding Standards](Coding Standards)
   * [Branching Strategy](Branching Strategy)
 * [Architecture](Architecture)
+  * [Physical hardware](Hardware Layer)
+  * [CPU Support layer (CPU)](CPU Layer)
+  * [Hardware Abstraction Layer (HAL)](HAL Layer)
+  * [Operating System (OS)](OS Layer)
+  * [Platform Abstraction Layer (PAL)](PAL Layer)
+  * [Common Language Runtime (CLR)](CLR Layer)
+  * [Interop](Interop Layer)
+  * [Base Class Libraries](BCL Layer)
+
+
 
