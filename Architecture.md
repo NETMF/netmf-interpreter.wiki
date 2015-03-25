@@ -11,7 +11,4 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * [Platform Abstraction Layer (PAL)](PAL Layer)
 * [Common Language Runtime (CLR)](CLR Layer)
 * [Interop](Interop Layer)
-* Base Class Libraries
-
-##### Base Class Libraries (BCL)
-These are the standard .NET Assemblies that are part of the framework. These provide the base types like strings and collections along with more advanced support such as networking etc...
+* [Base Class Libraries](BCL Layer)
