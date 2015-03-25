@@ -4,7 +4,7 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 ![.NET Micro Framework Layers](images/NetMFLayerDiagram.png)
 
 #### Layers
-* [Physical hardware](Hardware Layer)
+* [Physical hardware](Hardware Layer) (not shown in diagram)
 * CPU Support layer (CPU)
 * Hardware Abstraction Layer (HAL)
 * Operating System (OS)
