@@ -13,9 +13,6 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * Interop
 * Base Class Libraries
 
-##### The Common Language Runtime (CLR)
-The CLR contains the core of the run-time including the interpreter engine, the overall type system support as well as the garbage collector and managed heap.
-
 ##### Interop
 The interop layer is an extensible set of native code libraries that enable managed code libraries to expose functionality that is ultimately implemented in the native code of the system (much like P/Invoke does on the Mobile and desktop variants of the .NET Runtime).
 
