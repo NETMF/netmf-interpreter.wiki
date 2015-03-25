@@ -4,7 +4,7 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 ![.NET Micro Framework Layers](images/NetMFLayerDiagram.png)
 
 #### Layers
-* Physical hardware
+* [Physical hardware](Hardware Layer)
 * CPU Support layer (CPU)
 * Hardware Abstraction Layer (HAL)
 * Operating System (OS)
@@ -12,14 +12,6 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * Common Language Runtime (CLR)
 * Interop
 * Base Class Libraries
-
-##### Physical Hardware
-The physical hardware is, generally speaking, up to the system designer. The .NET Micro Framework is portable to any 32 bit micro controller with a reasonably modern C++ compiler. Based on popular demand the framework is currently built and tested for ARM Cortex-Mx micro-controllers. However, other processors are plausible. In fact the emulator that ships with the SDK is actually a port of the framework on top of Microsoft(R) Windows. Furthermore, third parties can, and have, built support for other processor architectures including big-endian as well as little-endian architectures:
-- ADI BlackFin
-- SuperH 2
-- ARMv6
-
-The .NET Micro Framework does not require or use any virtual memory or Memory Management Unit (MMU), though if you have one in your hardware there are sometimes advantages to enabling it. (i.e. Many of the ARM7 and ARM9 micro architecture based SoCs required enabling the MMU to get the performance benefits of caching)
 
 ##### CPU Support
 The CPU support layer provides a thin abstraction over base functionality for a CPU/SoC. Especially timers, watchdogs, GPIOs and the interrupt controller, all of which are tightly dependent on the particular CPU core and SoC used. 
