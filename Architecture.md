@@ -8,13 +8,10 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * [CPU Support layer (CPU)](CPU Layer)
 * [Hardware Abstraction Layer (HAL)](HAL Layer)
 * [Operating System (OS)](OS Layer)
-* Platform Abstraction Layer (PAL)
+* [Platform Abstraction Layer (PAL)](PAL Layer)
 * Common Language Runtime (CLR)
 * Interop
 * Base Class Libraries
-
-##### Platform Abstraction Layer (PAL)
-The PAL is responsible for abstracting the differences between using a full OS or a FULL HAL or various combinations of the options for abstracting the hardware. It provides a consistent lower level API surface for the rest of the runtime to work on. 
 
 ##### The Common Language Runtime (CLR)
 The CLR contains the core of the run-time including the interpreter engine, the overall type system support as well as the garbage collector and managed heap.
