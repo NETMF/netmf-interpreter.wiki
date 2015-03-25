@@ -9,7 +9,7 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 * [Hardware Abstraction Layer (HAL)](HAL Layer)
 * [Operating System (OS)](OS Layer)
 * [Platform Abstraction Layer (PAL)](PAL Layer)
-* Common Language Runtime (CLR)
+* [Common Language Runtime (CLR)](CLR Layer)
 * Interop
 * Base Class Libraries
 
