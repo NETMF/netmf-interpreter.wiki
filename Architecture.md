@@ -5,16 +5,13 @@ The .NET Micro Framework consist of several loosely coupled layers that leverage
 
 #### Layers
 * [Physical hardware](Hardware Layer) (not shown in diagram)
-* CPU Support layer (CPU)
+* [CPU Support layer (CPU)](CPU Layer)
 * Hardware Abstraction Layer (HAL)
 * Operating System (OS)
 * Platform Abstraction Layer (PAL)
 * Common Language Runtime (CLR)
 * Interop
 * Base Class Libraries
-
-##### CPU Support
-The CPU support layer provides a thin abstraction over base functionality for a CPU/SoC. Especially timers, watchdogs, GPIOs and the interrupt controller, all of which are tightly dependent on the particular CPU core and SoC used. 
 
 ##### Hardware Abstraction Layer
 This layer, as the name implies is responsible for abstracting out the hardware from the rest of the system. In effect it serves the role of an OS in providing Device Drivers for the rest of the system. If you have a full OS with its own driver model then a FULL HAL is usually not necessary. (The Windows port for the emulator uses a minimal HAL with most of the abstraction coming from the underlying OS)
