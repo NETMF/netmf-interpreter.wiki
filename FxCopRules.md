@@ -1,0 +1,1 @@
+Placeholder page for details of the FxCop rules used for the NETMF builds
