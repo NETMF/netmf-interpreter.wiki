@@ -1,0 +1,1 @@
+Placeholder page for the stylecop rules for new code in the Micro Framework
