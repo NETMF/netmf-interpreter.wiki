@@ -15,7 +15,10 @@ The .NET Micro Framework is an Open Source project with a number of users and, i
 
 While arbitrary violation of style guides leads to confusing, and harder to read and maintain code, dogmatic adherence without grasping the primary rule of style guidelines can be even worse. Thus, violations of the guidelines should raise a flag for reviewers. Submitters must provide reasonable justification for the exception and reviewers should consider the ultimate goal of style rules when considering if the exception is warranted. 
 
-A general thought experiment applied to style guidelines can help in deciding appropriateness of a particular choice - If I blurred out all the keywords and identifiers in the code could the remaining visual structure of the code convey any meaningful information about the code to the viewer? Style is about getting to the strongest possible positive answer to that question.
+A general thought experiment applied to style guidelines can help in deciding appropriateness of a particular choice:
+>If I blurred out all the keywords and identifiers in the code could the remaining visual structure of the code convey any meaningful information about the code to the viewer?
+
+Style is about getting to the strongest possible positive answer to that question.
 
 #### Coding Guidelines
 Coding guidelines are focused on correctness and robustness of the source code, along with compliance to architectural patterns defined for a project. That, is they are focused mostly on the aspects of the code that affect the final run-time behavior of the system. These include language specific patterns for ensuring correct code as well as general practices for building robust systems that can recover from non-catastrophic error conditions and quickly and cleanly report unrecoverable critical failures. Coding guidelines are generally language specific with additional extensions specific to a particular runtime framework or library.
@@ -43,9 +46,9 @@ void Foo( int one, int two,
 void Foo( int one, int two, int three );
 
 // Better
-void Foo(int one,
-         int two,
-         int three );
+void Foo( int one,
+          int two,
+          int three );
  
 // BEST
 void Foo( int one
