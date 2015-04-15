@@ -28,5 +28,5 @@ Forking the repository is a simple click on the "Fork" button on the repositorie
 This can be easily done through the "Pull Request" tab of your GitHub repository page
 6. Respond to review comments on your changes  
 This may entail additional changes to your code with an update to the Pull Request in order to fix issues, meet guidelines, etc.
-7. Core team commit changes to "upstream" NETMF repository
+7. Core team commits your changes to the "upstream" NETMF repository.  
 Once the Pull Request is approved, a core member of the team will apply the changes to the NETMF repository so they are available for everyone to include. 
