@@ -12,16 +12,7 @@ Establishing the official repository as the "Upstream" repository for your local
 The zip contains binaries necessary to build the SDK along with support files needed to build custom device images. Our longer term goal is to remove the need for these binaries - so they are a separate download at present.
 5. Unzip the contents of the tools zip to the parent folder of the repository  
 The tools and bin folders in the zip should become siblings of the folder containing the repository.
-For example:  
-```  
-...\GitHub\NETMF\
-|
-+---------------\Bin
-|
-+---------------\netmf-interpreter  
-|
-+---------------\Tools  
-```  
+6. Download and install the CMSIS library source from ARM. The specifics for the currently supported version are documented in the [readme.md](https://github.com/NETMF/netmf-interpreter/blob/dev/CMSIS/ReadMe.md) in the CMSIS folder of the source tree.
 
 ### Building the Code
 >**NOTE:** There are a number of online tutorials for how to build the NETMF code that list additional steps that are not applicable to the v4.4 and later GitHub repositories. You should treat these articles as highly advanced optimization hints and reviewed with a skeptical eye as the issues the original authors faced and wrote the article to deal with, may not exist anymore. Some contained steps that were simply unnecessary. However, in some cases the instructions are just wrong or potentially problematic due to a confusion on the differences between the Porting Kit and raw source tree builds that previously existed. Hopefully with the move to GitHub, a regularly updated WIKI and the simpler build support in V4.4 we can eliminate the confusion.
@@ -31,6 +22,7 @@ For example:
 * Visual Studio 2013 (Community, Pro or Ultimate editions)
 * Visual Studio SDK  
 To build the VSIX packages for integration with Visual Studio, you must have the Visual Studio SDK matching the version of VS you intend to target (e.g. VS2012, VS2013 or VS2015). At a minimum you must have the VS 2013 SDK installed as generation of the project templates requires that version. The build system will automatically skip generation of additional VSIX packages for a given version of VS if the corresponding VSSDK is not found.
+* Supported CMSIS package from ARM. The specifics for the currently supported version are documented in the [readme.md](https://github.com/NETMF/netmf-interpreter/blob/dev/CMSIS/ReadMe.md) file in the CMSIS folder of the source tree.
 
 ##### Running build_sdk.cmd
 1. Open a command prompt and navigate to the root of the repository
@@ -53,7 +45,7 @@ While a simple `msbuild` with no arguments is enough it tends to make for a nois
 This will build the Release version of the firmware for FLASH. If you want to build the debug version simply add 
 `/p:FLAVOR=Debug` to the command line to set the FLAVOR property to Debug.
 
-To make common shortcuts for command line builds easier the setenv_xxx scripts now include support to configure an optional `alias.txt` file via [DOSKEY](https://technet.microsoft.com/en-us/library/bb490894.aspx). If the `alias.txt` file is present the setenv_xxx.cmd scripts will load the macros in the file via `DOSKEY /macrofile=alias.txt`.  
+To make common shortcuts for command line builds easier the setenv_xxx scripts now include support to configure an optional `alias.txt` file via [DOSKEY](https://technet.microsoft.com/en-us/library/bb490894.aspx). If the `%SPOCLIENT%\alias.txt` file is present the setenv_xxx.cmd scripts will load the macros in the file via `DOSKEY /macrofile=alias.txt`.  
 A commonly used shortcut for the previously mentioned build command in `alias.txt` would be:  
 `mfbld=cls$Tmsbuild /flp:verbosity=detailed /clp:verbosity=minimal $*`  
 This sets up an alias command `mfbld` that clears the screen and runs msbuild with the previously mentioned logging settings. Furthermore, any additional arguments specified on the command line when using the mfbld alias are passed directly on to msbuild.
