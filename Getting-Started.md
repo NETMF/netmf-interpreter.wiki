@@ -19,9 +19,9 @@ The tools and bin folders in the zip should become siblings of the folder contai
 
 #### Building the SDK
 ##### Pre-Requisites for Building the SDK
-* Visual Studio 2013 (Community, Pro or Ultimate editions)
+* Visual Studio 2015 (Community, Pro or Ultimate editions)
 * Visual Studio SDK  
-To build the VSIX packages for integration with Visual Studio, you must have the Visual Studio SDK matching the version of VS you intend to target (e.g. VS2012, VS2013 or VS2015). At a minimum you must have the VS 2013 SDK installed as generation of the project templates requires that version. The build system will automatically skip generation of additional VSIX packages for a given version of VS if the corresponding VSSDK is not found.
+To build the VSIX packages for integration with Visual Studio, you must have the Visual Studio SDK matching the version of VS you intend to target (e.g. VS2013 or VS2015). At a minimum you must have the VS 2015 SDK installed as generation of the project templates requires that version. The build system will automatically skip generation of additional VSIX packages for a given version of VS if the corresponding VSSDK is not found.
 * Supported CMSIS package from ARM. The specifics for the currently supported version are documented in the [readme.md](https://github.com/NETMF/netmf-interpreter/blob/dev/CMSIS/ReadMe.md) file in the CMSIS folder of the source tree.
 
 ##### Running build_sdk.cmd
