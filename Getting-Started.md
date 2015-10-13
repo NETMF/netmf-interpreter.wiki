@@ -13,6 +13,10 @@ The zip contains binaries necessary to build the SDK along with support files ne
 5. Unzip the contents of the tools zip to the parent folder of the repository  
 The tools and bin folders in the zip should become siblings of the folder containing the repository.
 6. Download and install the CMSIS library source from ARM. The specifics for the currently supported version are documented in the [readme.md](https://github.com/NETMF/netmf-interpreter/blob/dev/CMSIS/ReadMe.md) in the CMSIS folder of the source tree.
+7. Download and install the [.NET Micro Framework Cryptographic Libraries](https://github.com/NETMF/netmf-interpreter/releases/tag/NETMFCryptoLibraries)
+  * The cryptographic libraries are provided in binary form only. They provide support for cryptographic signature creation and validation. The cryptographic libraries work with TinyBooter and MFDeploy as part of the process of building a secure firmware update solution.
+  * When prompted for an install location you should select the `crypto` folder in the root of your local repository. 
+  * If you need or want to maintain multiple NETMF based repositories you can simply copy the contents of the crypto folder between repositories since the MSI will only allow installing to one place.    
 
 ### Building the Code
 >**NOTE:** There are a number of online tutorials for how to build the NETMF code that list additional steps that are not applicable to the v4.4 and later GitHub repositories. You should treat these articles as highly advanced optimization hints and reviewed with a skeptical eye as the issues the original authors faced and wrote the article to deal with, may not exist anymore. Some contained steps that were simply unnecessary. However, in some cases the instructions are just wrong or potentially problematic due to a confusion on the differences between the Porting Kit and raw source tree builds that previously existed. Hopefully with the move to GitHub, a regularly updated WIKI and the simpler build support in V4.4 we can eliminate the confusion.
