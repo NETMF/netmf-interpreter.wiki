@@ -10,8 +10,8 @@ Establishing the official repository as the "Upstream" repository for your local
 `git remote add upstream https://github.com/NETMF/netmf-interpreter.git`
 4. Download the [binary tools](http://netmf.github.io/downloads/build-tools.zip) zip file  
 The zip contains binaries necessary to build the SDK along with support files needed to build custom device images. Our longer term goal is to remove the need for these binaries - so they are a separate download at present.
-5. Unzip the contents of the tools zip to the parent folder of the repository  
-The tools and bin folders in the zip should become siblings of the folder containing the repository.
+5. Unzip the contents of the tools zip to the _**parent**_ folder of the repository  
+_**The tools and bin folders in the zip should become siblings of the folder containing the repository**_.
 6. Download and install the CMSIS library source from ARM. The specifics for the currently supported version are documented in the [readme.md](https://github.com/NETMF/netmf-interpreter/blob/dev/CMSIS/ReadMe.md) in the CMSIS folder of the source tree.
 7. Download and install the [.NET Micro Framework Cryptographic Libraries](https://github.com/NETMF/netmf-interpreter/releases/tag/NETMFCryptoLibraries)
   * The cryptographic libraries are provided in binary form only. They provide support for cryptographic signature creation and validation. The cryptographic libraries work with TinyBooter and MFDeploy as part of the process of building a secure firmware update solution.
