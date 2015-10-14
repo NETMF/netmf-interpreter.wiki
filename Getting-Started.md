@@ -52,6 +52,7 @@ While a simple `msbuild` with no arguments is enough it tends to make for a nois
 This will build the Release version of the firmware for FLASH. If you want to build the debug version simply add 
 `/p:FLAVOR=Debug` to the command line to set the FLAVOR property to Debug.
 
+###### Command Alias Support
 To make common shortcuts for command line builds easier the setenv_xxx scripts now include support to configure an optional `alias.txt` file via [DOSKEY](https://technet.microsoft.com/en-us/library/bb490894.aspx). If the `%SPOCLIENT%\alias.txt` file is present the setenv_xxx.cmd scripts will load the macros in the file via `DOSKEY /macrofile=alias.txt`.  
 A commonly used shortcut for the previously mentioned build command in `alias.txt` would be:  
 `mfbld=cls$Tmsbuild /flp:verbosity=detailed /clp:verbosity=minimal $*`  
