@@ -30,6 +30,8 @@ The Visual Studio SDK was renamed to Visual Studio Extensibility Tools in VS 201
 * Supported CMSIS package from ARM. The specifics for the currently supported version are documented in the [readme.md](https://github.com/NETMF/netmf-interpreter/blob/dev/CMSIS/ReadMe.md) file in the CMSIS folder of the source tree.
 
 ##### Running build_sdk.cmd
+> **NOTE:** Building the SDK is only needed for pre-release versions of the NETMF. A fully signed binary for the current version is available from the [Visual Studio Gallery](https://visualstudiogallery.msdn.microsoft.com/) (on the web or directly from within Visual Studio **Tools | Extensions and Updates**) and from the [Releases](https://github.com/NETMF/netmf-interpreter/releases) section of the NETMF GitHub site.
+
 1. Open a command prompt and navigate to the root of the repository
 2. Run the build_sdk.cmd command script to generate a new SDK MSI and VSIX packages.  
 This will generate the SDK installer MSI and the VSIX packages in the BuildOutput folder:  
