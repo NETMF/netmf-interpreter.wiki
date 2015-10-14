@@ -15,7 +15,7 @@ _**The tools and bin folders in the zip should become siblings of the folder con
 6. Download and install the CMSIS library source from ARM. The specifics for the currently supported version are documented in the [readme.md](https://github.com/NETMF/netmf-interpreter/blob/dev/CMSIS/ReadMe.md) in the CMSIS folder of the source tree.
 7. Download and install the [.NET Micro Framework Cryptographic Libraries](https://github.com/NETMF/netmf-interpreter/releases/tag/NETMFCryptoLibraries)
   * The cryptographic libraries are provided in binary form only. They provide support for cryptographic signature creation and validation. The cryptographic libraries work with TinyBooter and MFDeploy as part of the process of building a secure firmware update solution.
-  * When prompted for an install location you should select the `crypto` folder in the root of your local repository. 
+  * When prompted for an install location you should select the root of your local repository. 
   * If you need or want to maintain multiple NETMF based repositories you can simply copy the contents of the crypto folder between repositories since the MSI will only allow installing to one place.    
 
 ### Building the Code
