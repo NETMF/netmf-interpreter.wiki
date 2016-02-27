@@ -5,3 +5,4 @@ The CPU support layer provides a thin abstraction over base functionality for a 
 1. [CPU Power and Reset](CPU Power and Reset APIs)
 1. [CPU Clocks and Timers](CPU Clocks and Timers)
 1. [CPU GPIO](CPU GPIO APIs)
+1. [CPU SPI APIs](CPU SPI APIs)
