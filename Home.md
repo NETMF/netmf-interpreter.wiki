@@ -11,6 +11,7 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
   4. [Branching Strategy](Branching Strategy)
 2. [Architecture of the .NET Micro Framework](Architecture)
 3. Navigating the code
+4. [Build System Requirements](BuildSystemRequirements)
 
 
 
