@@ -101,7 +101,7 @@ That is dependency resolution. In particular for NETMF, and many types of softwa
 
 1. Hard dependencies  
 These are the standard normal dependencies that build systems have handled since the very first one was built. For example, Application A
-requires library xyz to link so the build must build library xyz before it can link ling application A. Some build systems will not even
+requires library xyz to link so the build must build library xyz before it can link application A. Some build systems will not even
 start building A until xyz is finished more modern systems take advantage of multi-core systems and allow building the object files for A
 while building XYZ and only block the link stage of A for xyz to complete.
 2. Soft, API or interface based dependencies  
