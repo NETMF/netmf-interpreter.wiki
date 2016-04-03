@@ -5,15 +5,6 @@ section serves as a high level guide to understanding the needs of the build inf
 needs are fairly common and straight forward requirements of any software build system. Some aspects are unique to the needs of embedded
 micro controllers, and a few are specific to NETMF itself.
 
-It is important to note that the .NET Micro framework is a target architecture neutral platform. That is, NETMF is designed and intended to
-run on any 32 bit target architecture including both little-endian and big-endian systems. Furthermore, since NETMF is an Open Source project
-it needs to support the use of Open Source compilers and tools. Thus, the NETMF build system for C, C++ and assembly code must be extensible
-to include new tool chains for new architectures as well as multiple OSS and commercial compilers for each architecture. This doesn't mean
-that the build has to implement all such support, just that it must allow for someone to add it without breaking the existing systems. That
-is the build must allow for extensibility of the compilation tool chain used and must allow the user to select which one to use if more than
-one is available for a given target. Ideally, the system could detect which tool sets are installed and automatically select the tool set if
-only one is available for a given target architecture (The current NETMF firmware build does not have such an optimization).
-
 #### A brief history of the system (as of v4.4)
 The current system began as a purely MAKEFILE based build, since MSBuild didn't exist at the time. When the Micro Framework
 was moving out of an internal product to a general purpose platform for use by third parties there was strong demand to move
@@ -35,6 +26,16 @@ There are several different top level scenarios for the build system:
 1. Building the SDK used by developers to build applications deployed to NETMF
 1. Building the Firmware images for a .NET Micro Framework device
 1. Building applications written by third parties to deploy to a NETMF enabled device
+
+#### Target Architecture Neutrality
+It is important to note that the .NET Micro framework is a target architecture neutral platform. That is, NETMF is designed and intended to
+run on any 32 bit target architecture including both little-endian and big-endian systems. Furthermore, since NETMF is an Open Source project
+it needs to support the use of Open Source compilers and tools. Thus, the NETMF build system for C, C++ and assembly code must be extensible
+to include new tool chains for new architectures as well as multiple OSS and commercial compilers for each architecture. This doesn't mean
+that the build has to implement all such support, just that it must allow for someone to add it without breaking the existing systems. That
+is the build must allow for extensibility of the compilation tool chain used and must allow the user to select which one to use if more than
+one is available for a given target. Ideally, the system could detect which tool sets are installed and automatically select the tool set if
+only one is available for a given target architecture (The current NETMF firmware build does not have such an optimization).
 
 #### Building infrastructure components
 This stage of the build is intended to resolve the ["Chicken vs. Egg" problem](https://en.wikipedia.org/wiki/Chicken_or_the_egg#Chicken-and-egg_problem).
