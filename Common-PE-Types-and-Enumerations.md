@@ -1,5 +1,5 @@
 #Philosophy
-The PE File format is expressed in terms of a number of common types. In code these are generally realized as a typedef or type alias of some sort to help ensure both clarity of code and correctness of use. This is preferred over use of raw primitive types directly as they convey no real meaning beyond their basic ranges.
+The PE File format is expressed in terms of a number of common types. In code these are generally realized as an enumeration, typedef or type alias of some sort to help ensure both clarity of code and correctness of use. This additional clarity and type safety is preferred over use of raw primitive types directly as they convey no real meaning beyond their basic ranges making correct use of the code less obvious and more error prone.
 
 ##Table Index
 Many PE data structures store an index into a particular table index as a field. This table defines the type names used to store the index and which table it is an index into.
