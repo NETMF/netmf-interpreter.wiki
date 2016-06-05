@@ -7,6 +7,7 @@ ECMA-335 specification. NETMF PE file format is essentially an extended subset o
 
 - The number and size of the metadata tables is limited in NETMF to keep the overall memory footprint as low as possible.
 - Since NETMF is designed to operate without an OS the Windows PE32/COFF header, tables and information is stripped out
+- Switch instruction branch table index is limited to 8 bits
 - Table indexes are limited to 12 bits
   - This also means that the metadata tokens are 16 bits and not 32 so the actual IL instruction stream is different for NETMF
 - Resources are handled in a very different manner with their own special table in the assembly header
