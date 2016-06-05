@@ -4,6 +4,8 @@
     * [Contribution License Agreement](Contribution License Agreement)
   * [Coding Standards](Coding Standards)
   * [Branching Strategy](Branching Strategy)
+* Tools
+  * [MetadataProcessor](MetadataProcessor)
 * [Architecture](Architecture)
   * [Physical hardware](Hardware Layer)
   * [CPU Support layer (CPU)](CPU Layer)
