@@ -9,11 +9,21 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
   2. [Contributing](Contributing)
   3. [Coding Standards](Coding Standards)
   4. [Branching Strategy](Branching Strategy)
+  5. [Build System Requirements](BuildSystemRequirements)
 2. [Architecture of the .NET Micro Framework](Architecture)
+  1. [Physical hardware](Hardware Layer)
+  2. [CPU Support layer (CPU)](CPU Layer)
+  3. [Hardware Abstraction Layer (HAL)](HAL Layer)
+  4. [Operating System (OS)](OS Layer)
+  5. [Platform Abstraction Layer (PAL)](PAL Layer)
+  6. [Common Language Runtime (CLR)](CLR Layer)
+  7. [Interop](Interop Layer)
+  8. [Base Class Libraries](BCL Layer)
 3. Tools
   1. [MetadataProcessor](MetadataProcessor)
-4. Navigating the code
-5. [Build System Requirements](BuildSystemRequirements)
+4. File Formats
+  1. [PE Metadata File Format](PeFileFormat)
+
 
 
 
