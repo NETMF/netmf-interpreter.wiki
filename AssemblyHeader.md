@@ -22,9 +22,8 @@ The Structure of the AssemblyHeader is as follows:
 The following sections describe the individual fields of the AssemblyHeader structure.
 
 ###### Marker
-The assembly marker is an eight character marker consisting of the  non zero terminated string 'MSSpot1' in ASCII encoded characters.
-This is used to clearly identify a .NET Micro Framework PE file on disk and in memory at runtime. It also indicates the version of
-this data structure, thus any modifications to this structure in future releases **MUST** use a new marker string.
+The assembly marker is an eight character marker consisting of a string non zero terminated ASCII encoded characters.
+This is used to clearly identify a .NET Micro Framework PE file on disk and in memory at runtime. It also indicates the version of this data structure, thus any modifications to this structure in future releases **MUST** use a new marker string. For All released versions of NETMF up to and including v4.4 this string is 'MSSpot1'
 
 ###### HeaderCRC
 ANSI X3.66 32 bit CRC for the AssemblyHeader. This is computed assuming the HeaderCRC and AssemblyCRC fields are 0.
