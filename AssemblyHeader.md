@@ -6,7 +6,7 @@ The Structure of the AssemblyHeader is as follows:
 
 | Name                                            | Type                  | Description  
 |-------------------------------------------------|-----------------------|------------  
-| [Marker](#marker)                               | `uint8_t[8]`          | Id marker for an assembly ('MSSpot1')  
+| [Marker](#marker)                               | `uint8_t[8]`          | Id marker for an assembly  
 | [HeaderCRC](#headercrc)                         | `uint32_t`            | CRC32 of the AssemblyHeader structure itself
 | [AssemblyCRC](#assemblycrc)                     | `uint32_t`            | CRC32 of the complete assembly
 | [Flags](#flags)                                 | [AssemblyHeaderFlags](#flags) | Flags for the assembly
