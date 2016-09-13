@@ -57,4 +57,9 @@ A commonly used shortcut for the previously mentioned build command in `alias.tx
 `mfbld=cls$Tmsbuild /flp:verbosity=detailed /clp:verbosity=minimal $*`  
 This sets up an alias command `mfbld` that clears the screen and runs msbuild with the previously mentioned logging settings. Furthermore, any additional arguments specified on the command line when using the mfbld alias are passed directly on to msbuild.
 
+#### Flashing the firmware
 
+The steps required to flash the firmware vary based on the interfaces available
+on a particular SoC or board.
+
+* [[Flashing STM32Fx firmware]]
