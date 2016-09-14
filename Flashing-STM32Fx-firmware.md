@@ -28,7 +28,7 @@ Any board that provides Serial Wire Debug (SWD) interface can be flashed via [ST
 2. _Optional: If the target is not automatically connected, on the **Target** menu select **Connect**_
 3. On the **Target** menu select **Program and Verify** and browse for `tinybooter.hex` file
 4. _Optional: Modify flashing options in the **Download** dialog_
-5. Press **Start**
+5. Press the **Start** button
 
 #### Flashing TinyCLR
 
