@@ -19,7 +19,7 @@ using Visual Studio for resource constrained embedded devices. .NET Micro Framew
    4. [Operating System (OS)](OS%20Layer)
    5. [Platform Abstraction Layer (PAL)](PAL%20Layer)
    6. [Common Language Runtime (CLR)](CLR%20Layer)
-   7. [Interop](Interop&#8208;Layer)
+   7. [Interop](Interop%20Layer)
    8. [Base Class Libraries](BCL%20Layer)
 3. Tools
    1. [MetadataProcessor](MetadataProcessor)
